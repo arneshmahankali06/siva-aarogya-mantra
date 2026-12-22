@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="85%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#16A34A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#16A34A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#orb)"/>
+  <circle cx="1100" cy="560" r="190" fill="#16A34A" fill-opacity="0.08"/>
+  <rect x="64" y="64" width="1152" height="592" rx="32" fill="#FFFFFF" fill-opacity="0.65" stroke="#16A34A" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="104" y="114" width="380" height="46" rx="23" fill="#16A34A" fill-opacity="0.14" stroke="#16A34A" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="294" y="143" fill="#16A34A" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="1.6">GUT HEALTH • DEMO + FULL</text>
+  <text x="104" y="315" fill="#10241D" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="62" font-weight="800">Telugu Home-Food Gut Plate</text>
+  <text x="104" y="384" fill="#475E56" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="500">Curd, Pappu, Fermented & Light Dinners</text>
+  <line x1="104" y1="454" x2="430" y2="454" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+  <text x="104" y="532" fill="#10241D" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="700">SIVA AAROGYA MANTRA • SIVA GANDHAMSETTY</text>
+  <text x="104" y="572" fill="#52645D" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="20">IG @sivagadhamsetty (280K+)  •  YT @sivagadhamsetty1984 (56.6K+)</text>
+</svg>

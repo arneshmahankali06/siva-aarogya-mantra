@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F14"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#090D12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#EAB308" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#EAB308" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <rect x="64" y="64" width="1152" height="592" rx="28" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <rect x="96" y="108" width="270" height="44" rx="22" fill="#EAB308" fill-opacity="0.18" stroke="#EAB308" stroke-width="1.5"/>
+  <text x="231" y="137" fill="#EAB308" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="2">EP 03 • PREMIUM</text>
+  <text x="96" y="310" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="800">Morning Routine</text>
+  <text x="96" y="382" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="500">Craving & Habit System</text>
+  <line x1="96" y1="456" x2="420" y2="456" stroke="#EAB308" stroke-width="5" stroke-linecap="round"/>
+  <text x="96" y="534" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">SIVA GANDHAMSETTY • WEIGHT LOSS SERIES</text>
+  <text x="96" y="574" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="20">IG @sivagadhamsetty (280K+)  •  YT @sivagadhamsetty1984</text>
+</svg>

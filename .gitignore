@@ -1,0 +1,16 @@
+node_modules/
+.env
+dist/
+*.log
+
+# Local video editing drafts & legacy unused assets
+CapCut Drafts/
+CapCut Materials/
+JianyingPro Presets/
+edited_screenshots/
+siva/
+public/
+khaali-dukaan-reel (1).html
+1204 (1)(2).mp4
+1206.mp4
+

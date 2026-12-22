@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', 'Plus Jakarta Sans', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --bg-canvas: #f7faf7;
+    --bg-surface: #ffffff;
+    --bg-soft: #eef5f0;
+    --emerald-deep: #0f5132;
+    --emerald-accent: #10b981;
+    --warm-amber: #d97706;
+    --text-primary: #11221b;
+    --text-muted: #52645d;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    overflow-x: hidden;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-stat {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Pleasant Aarogya Mantra soft botanical ambient surfaces */
+.bg-wellness-mesh {
+  background-image:
+    radial-gradient(ellipse 70% 45% at 15% 0%, rgba(16, 185, 129, 0.12) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 40% at 85% 5%, rgba(245, 158, 11, 0.11) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 50% 100%, rgba(13, 148, 136, 0.07) 0%, transparent 70%);
+}
+
+.bg-soft-dots {
+  background-image: radial-gradient(rgba(15, 81, 50, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.card-wellness {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(15, 81, 50, 0.09);
+  box-shadow:
+    0 10px 30px -12px rgba(17, 34, 27, 0.08),
+    0 2px 6px -1px rgba(17, 34, 27, 0.04);
+}
+
+.card-wellness-hover:hover {
+  border-color: rgba(16, 185, 129, 0.45);
+  box-shadow:
+    0 22px 44px -16px rgba(15, 81, 50, 0.16),
+    0 4px 12px -2px rgba(16, 185, 129, 0.12);
+  transform: translateY(-2px);
+}
+
+/* Pleasant custom scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #edf3ee;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 81, 50, 0.22);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 81, 50, 0.42);
+}
