@@ -33,8 +33,10 @@
     "react-dom": "^19.3.1",
     "three": "^0.187.0"
   },
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "devDependencies": {
-    "@rolldown/binding-win32-x64-msvc": "^1.4.0",
     "@tailwindcss/vite": "^4.3.5",
     "@vitejs/plugin-react": "^6.3.1",
     "tailwindcss": "^4.3.5",
